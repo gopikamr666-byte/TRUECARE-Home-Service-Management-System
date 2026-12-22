@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <rect width="640" height="460" rx="28" fill="#F0FDFA"/>
+  <circle cx="520" cy="110" r="70" fill="#CCFBF1"/>
+  <circle cx="120" cy="360" r="80" fill="#99F6E4" fill-opacity="0.4"/>
+  <!-- Shield emblem -->
+  <path d="M320 68L450 116V230C450 315 394 378 320 404C246 378 190 315 190 230V116L320 68Z" fill="#FFFFFF" stroke="#14B8A6" stroke-width="4"/>
+  <path d="M320 96L422 134V228C422 296 378 346 320 368C262 346 218 296 218 228V134L320 96Z" fill="#0F766E"/>
+  <!-- Check + House icon inside shield -->
+  <path d="M320 156L268 200V272H304V234H336V272H372V200L320 156Z" fill="#FFFFFF" fill-opacity="0.95"/>
+  <circle cx="378" cy="288" r="30" fill="#F59E0B"/>
+  <path d="M366 288L374 296L391 279" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Floating stat pills -->
+  <rect x="64" y="120" width="165" height="62" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="84" y="147" font-family="Segoe UI, sans-serif" font-weight="800" font-size="18" fill="#0F766E">4.9 / 5.0</text>
+  <text x="84" y="167" font-family="Segoe UI, sans-serif" font-weight="500" font-size="12" fill="#64748B">Customer Rating</text>
+  <rect x="415" y="310" width="175" height="62" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="435" y="337" font-family="Segoe UI, sans-serif" font-weight="800" font-size="18" fill="#0F172A">100% Vetted</text>
+  <text x="435" y="357" font-family="Segoe UI, sans-serif" font-weight="500" font-size="12" fill="#64748B">Background Checked</text>
+</svg>

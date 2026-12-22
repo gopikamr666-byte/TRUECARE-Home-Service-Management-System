@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" fill="none">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="720" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+    <linearGradient id="cardTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="540" rx="32" fill="url(#bgSky)"/>
+  <circle cx="590" cy="110" r="85" fill="#99F6E4" fill-opacity="0.45"/>
+  <circle cx="110" cy="440" r="95" fill="#5EEAD4" fill-opacity="0.25"/>
+  <!-- Modern sunlit room backdrop -->
+  <rect x="90" y="95" width="540" height="350" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="130" y="130" width="170" height="150" rx="14" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="2"/>
+  <line x1="215" y1="130" x2="215" y2="280" stroke="#FFFFFF" stroke-width="4"/>
+  <line x1="130" y1="205" x2="300" y2="205" stroke="#FFFFFF" stroke-width="4"/>
+  <!-- Potted Plant -->
+  <rect x="528" y="295" width="44" height="52" rx="10" fill="#F59E0B"/>
+  <path d="M550 295C550 260 520 245 510 260C525 270 535 280 550 295Z" fill="#0F766E"/>
+  <path d="M550 295C550 250 580 235 592 252C576 268 565 278 550 295Z" fill="#14B8A6"/>
+  <path d="M550 295C542 250 550 220 562 225C562 248 558 270 550 295Z" fill="#0D9488"/>
+  <!-- Modern Sofa -->
+  <rect x="175" y="295" width="320" height="82" rx="20" fill="#0F766E"/>
+  <rect x="195" y="265" width="280" height="48" rx="16" fill="#14B8A6"/>
+  <rect x="160" y="310" width="34" height="72" rx="12" fill="#115E59"/>
+  <rect x="476" y="310" width="34" height="72" rx="12" fill="#115E59"/>
+  <rect x="215" y="280" width="54" height="44" rx="10" fill="#FEF3C7"/>
+  <rect x="400" y="280" width="54" height="44" rx="10" fill="#CCFBF1"/>
+  <!-- Clean Rug -->
+  <rect x="145" y="396" width="380" height="26" rx="13" fill="#F1F5F9"/>
+  <!-- Floating Verified Badge Card -->
+  <rect x="345" y="128" width="248" height="92" rx="18" fill="#FFFFFF" stroke="#CCFBF1" stroke-width="2"/>
+  <rect x="365" y="148" width="52" height="52" rx="14" fill="url(#cardTeal)"/>
+  <path d="M382 174L388 180L401 167" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="430" y="169" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-weight="700" font-size="15" fill="#0F172A">100% Sanitized</text>
+  <text x="430" y="191" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-weight="500" font-size="13" fill="#64748B">Eco-safe &amp; Verified Pros</text>
+  <!-- Sparkles -->
+  <path d="M122 80L126 90L136 94L126 98L122 108L118 98L108 94L118 90L122 80Z" fill="#F59E0B"/>
+  <path d="M598 228L603 240L615 245L603 250L598 262L593 250L581 245L593 240L598 228Z" fill="#14B8A6"/>
+  <path d="M326 112L329 120L337 123L329 126L326 134L323 126L315 123L323 120L326 112Z" fill="#F59E0B"/>
+</svg>
